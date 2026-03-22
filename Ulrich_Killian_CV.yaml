@@ -1,0 +1,30 @@
+cv:
+  name: Jonang Ulrich
+  location: Yaoundé, Cameroon
+  sections:
+    summary:
+      - Senior Software Engineer specialized in architecting scalable Web and Mobile systems.
+      - Expert in full-stack TypeScript ecosystems (Next.js, NestJS) and cross-platform development (React Native).
+      - Aspiring PhD candidate in Software Engineering (Italy).
+    experience:
+      - company: Senior Software Engineering Projects
+        position: Senior Software Engineer (Web & Mobile)
+        location: Yaoundé, Cameroon
+        start_date: 2025-03
+        highlights:
+          - Architected cross-platform mobile environments using React Native and Gemini AI integration.
+          - Developed multi-tenant web platforms using Next.js and NestJS with strict data isolation (e.g., Wordoo).
+          - Optimized database performance using PostgreSQL, MongoDB, and Prisma ORM.
+          - Engineered RAG-based pedagogical engines for national exam preparation (e.g., Pocket Tutor).
+    education:
+      - institution: Technical University
+        area: PhD in Software Engineering
+        study_type: Prospective Candidate
+        location: Italy
+    skills:
+      - label: Languages
+        details: TypeScript, JavaScript (ES6+), Node.js, Python
+      - label: Frameworks
+        details: React Native, React, NestJS, Next.js, Express
+      - label: Infrastructure
+        details: PostgreSQL, MongoDB, Prisma, Docker, GitHub Actions

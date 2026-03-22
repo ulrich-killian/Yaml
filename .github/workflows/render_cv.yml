@@ -1,0 +1,32 @@
+name: Render CV
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "Ulrich_Killian_CV.yaml"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install RenderCV
+        run: pip install "rendercv[full]"
+
+      - name: Render PDF
+        run: rendercv render Ulrich_Killian_CV.yaml
+
+      - name: Upload PDF Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Jonang_Ulrich_CV
+          path: rendercv_output/*.pdf
